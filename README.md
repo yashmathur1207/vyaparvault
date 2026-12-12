@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Voice2Vault OS
+# ⚡ VyaparVault OS
 
 ### *VyaparVault ERP — a multi-agent AI workforce for Indian small businesses & mandis*
 
@@ -20,7 +20,7 @@
 
 Small traders in India still run their business on handwritten **kachha bills**, voice notes and a paper **khata**. Mistakes creep in, such as a wrong balance, a duplicate entry or an unnoticed credit-limit breach, and nobody catches them until the money is already lost.
 
-**Voice2Vault OS** is an autonomous, multi-agent system that turns that messy input into clean, auditable accounting records:
+**VyaparVault OS** is an autonomous, multi-agent system that turns that messy input into clean, auditable accounting records:
 
 - 🎙️ Takes a **Hinglish text, voice note or photo of a handwritten bill**
 - 🧠 A **Planner Agent** (Google Gemma 4) breaks the request into a task graph
@@ -167,8 +167,8 @@ The simulated backend has these tables: `customers`, `price_list`, `inventory`, 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Shahanahmedqureshi/Voice2Vault.git
-cd Voice2Vault
+git clone https://github.com/yashmathur1207/vyaparvault.git
+cd VyaparVault
 
 # 2. Install dependencies
 npm install          # or: bun install
@@ -214,7 +214,7 @@ Pure financial functions are covered by an automated suite in `src/tools/unitTes
 ## 📁 Project Structure
 
 ```
-Voice2Vault/
+VyaparVault/
 ├── server.ts                    # Express server (Gemma API proxy)
 ├── index.html
 ├── vite.config.ts
@@ -248,8 +248,8 @@ Voice2Vault/
 
 ## 👤 Author
 
-**Shahan Ahmed Qureshi**
-GitHub: [@Shahanahmedqureshi](https://github.com/Shahanahmedqureshi)
+**Yash Mathur**
+GitHub: [@yashmathur1207](https://github.com/yashmathur1207)
 
 ---
 
